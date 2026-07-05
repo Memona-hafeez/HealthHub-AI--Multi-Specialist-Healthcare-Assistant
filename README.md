@@ -122,4 +122,4 @@ This project is open-source and available under the [MIT License](LICENSE).
 ## 👨‍💻 Developed By
 
 **Waris**
-📧 Reach me out at: Warishayat666@gmail.com
+📧 Reach me out at: memonahafeez12@gmail.cpm
